@@ -1,0 +1,13 @@
+FastAPI is a modern, fast (high-performance) web framework for building APIs with Python.
+It is based on standard Python type hints and provides automatic interactive API documentation.
+FastAPI is widely used for building machine learning and AI-powered applications.
+
+Retrieval Augmented Generation (RAG) is an AI technique that combines information retrieval
+with large language models. Instead of relying only on the model's internal knowledge,
+RAG retrieves relevant information from external documents and uses it to generate accurate answers.
+
+In a RAG system, documents are first split into smaller chunks.
+These chunks are converted into numerical embeddings using embedding models.
+The embeddings are stored in a vector database such as FAISS.
+When a user asks a question, the system retrieves the most relevant chunks
+and passes them to a language model to generate a grounded response.
